@@ -17,16 +17,11 @@ Signée et notarisée par Apple — macOS 13 ou ultérieur.
 
 </div>
 
+**In English:** Drop in a PDF to see whether it contains a structured Factur-X invoice and inspect the embedded data on your Mac.
+
+[← All projects / Tous les projets](https://github.com/Romain04240)
+
 ---
-
-À partir du **1ᵉʳ septembre 2026**, toute entreprise française assujettie à la
-TVA doit savoir *recevoir* une facture électronique ; à partir du 1ᵉʳ septembre
-2027, les TPE doivent savoir en *émettre*.
-
-Un PDF qui ressemble à une facture n'en est pas une. Ce qui compte est
-invisible à l'écran : un fichier XML embarqué dans le document. Cet outil
-répond à la question qu'on se pose alors — **mon fichier est-il exploitable, ou
-mon destinataire va-t-il devoir tout ressaisir ?**
 
 ## Les deux réponses possibles
 
@@ -40,6 +35,15 @@ permet de les distinguer. C'est tout l'objet de l'outil.
 | Le XML est là : profil, mentions obligatoires, totaux, ventilation de TVA — tout est lu et contrôlé. | Pour un destinataire, c'est une image. Il devra ressaisir les montants, ou les faire reconnaître. |
 
 Les deux sont dans [`Samples/`](Samples) : déposez-les pour voir.
+
+À partir du **1ᵉʳ septembre 2026**, toute entreprise française assujettie à la
+TVA doit savoir *recevoir* une facture électronique ; à partir du 1ᵉʳ septembre
+2027, les TPE doivent savoir en *émettre*.
+
+Un PDF qui ressemble à une facture n'en est pas une. Ce qui compte est
+invisible à l'écran : un fichier XML embarqué dans le document. Cet outil
+répond à la question qu'on se pose alors — **mon fichier est-il exploitable, ou
+mon destinataire va-t-il devoir tout ressaisir ?**
 
 ## Ce qui se passe quand le XML manque
 
