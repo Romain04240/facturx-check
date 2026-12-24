@@ -217,3 +217,7 @@ pourquoi ? Écrivez-moi : c'est ce qui décide de la suite.
 ## Licence
 
 MIT — voir [LICENSE](LICENSE).
+
+## Protection de la branche principale
+
+Pour éviter les erreurs accidentelles, la branche principale est protégée : les modifications passent par une pull request, et sa suppression ou la réécriture forcée de son historique sont bloquées. C'est uniquement une mesure de sécurité. Elle ne modifie ni les conditions du projet, ni l'accès au dépôt, ni la possibilité pour chacun de proposer des contributions.
