@@ -2,6 +2,9 @@
 
 # Factur-X Check
 
+**Is your PDF a structured Factur-X invoice?**
+Drop it in to inspect the embedded invoice data locally on your Mac.
+
 **Votre PDF est-il vraiment une facture électronique ?**
 La réponse en le déposant — et rien ne quitte votre Mac.
 
@@ -11,7 +14,7 @@ La réponse en le déposant — et rien ne quitte votre Mac.
 [![46 tests](https://img.shields.io/badge/tests-46-2ea44f)](Tests)
 [![Licence MIT](https://img.shields.io/badge/licence-MIT-0a7cba)](LICENSE)
 
-### [⬇︎ Télécharger l'application](https://github.com/Romain04240/facturx-check/releases/latest)
+### [⬇︎ Download / Télécharger l'application](https://github.com/Romain04240/facturx-check/releases/latest)
 
 Signée et notarisée par Apple — macOS 13 ou ultérieur.
 
